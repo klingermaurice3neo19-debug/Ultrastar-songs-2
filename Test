@@ -1,0 +1,6 @@
+git initgit
+git add
+git comit -m "Erster Upload"
+git branch -M main
+git remote add origin URL-ZU-IHREM-GITHUB-REPO
+git push -u origin main
